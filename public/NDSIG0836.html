@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Neo Draft Solutions · Instagram Card</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main id="message" hidden>
+    <img class="brand" src="/neo-draft-logo.png" width="500" height="500" alt="">
+    <p class="eyebrow">NEO DRAFT SOLUTIONS · INSTAGRAM</p>
+    <h1 id="title"></h1>
+    <p id="detail"></p>
+    <form id="activation" hidden>
+      <p class="card-id">Card ID <strong id="card-id"></strong></p>
+      <label for="business">Business name</label>
+      <input id="business" name="business" autocomplete="organization" maxlength="160" required>
+      <label for="profile">Instagram profile link or @username</label>
+      <input id="profile" name="profile" autocapitalize="none" spellcheck="false"
+             placeholder="@yourbusiness" maxlength="512" required>
+      <p id="form-error" class="form-error" role="alert" hidden></p>
+      <button type="submit">Continue to WhatsApp</button>
+      <p class="form-note">Review the prefilled message in WhatsApp, then tap Send.</p>
+    </form>
+  </main>
+  <noscript>Enable JavaScript to open this Neo Draft Solutions Instagram card.</noscript>
+</body>
+</html>
